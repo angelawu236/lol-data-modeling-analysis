@@ -46,14 +46,16 @@ I also found missing values in firstmidtower, goldat10, and monsterkillsenemyjun
 
 The resulting dataset now has one row per team per game, and can be the dataset for EDA and hypothesis testing, as well as predictive modeling. 
 
-Here is the head: 
+Here is the head:
+
+| gameid                |   xpat10 |   killsat10 |   deathsat10 |   dragons | firstdragon   |   goldat10 | firstherald   |   firstmidtower | won   |      kda |
+|:----------------------|---------:|------------:|-------------:|----------:|:--------------|-----------:|:--------------|----------------:|:------|---------:|
+| ESPORTSTMNT01_2690210 |    18213 |           3 |            0 |         1 | False         |      16218 | True          |               1 | False | 3        |
+| ESPORTSTMNT01_2690210 |    18076 |           0 |            3 |         3 | True          |      14695 | False         |               0 | True  | 0        |
+| ESPORTSTMNT01_2690219 |    17462 |           1 |            3 |         1 | False         |      14939 | True          |               0 | False | 0.333333 |
+| ESPORTSTMNT01_2690219 |    19048 |           3 |            1 |         4 | True          |      16558 | False         |               1 | True  | 3        |
+| ESPORTSTMNT01_2690227 |    19600 |           0 |            1 |         4 | True          |      15466 | False         |               1 | True  | 0        |
  
-| gameid | xpat10 | killsat10 | deathsat10 | firstdragon | goldat10 | firstherald | won | kda |
-|---|---|---|---|---|---|---|---|---|
-| ESPORTSTMNT01_2690210 | 28993.0 | 3.0 | 5.0 | False | 23523.0 | False | False | 0.6 |
-| ESPORTSTMNT01_2690210 | 27612.0 | 5.0 | 3.0 | True | 25285.0 | True | True | 1.667 |
-| ESPORTSTMNT01_2690219 | 27373.0 | 3.0 | 6.0 | False | 23603.0 | False | False | 0.5 |
-| ESPORTSTMNT01_2690219 | 29567.0 | 6.0 | 3.0 | True | 24952.0 | True | True | 2.0 |
  
 ### Univariate Analysis
  
@@ -79,10 +81,10 @@ Teams with higher gold at 10 minutes tend to also have higher KDA values, and th
  
 The table below shows mean values of key early-game statistics, grouped by match outcome:
  
-| won | kda | xpat10 | firstdragon | goldat10 | firstherald |
-|---|---|---|---|---|---|
-| False | 0.75 | 27757.37 | 0.35 | 14825.74 | 0.36 |
-| True | 1.51 | 29034.52 | 0.65 | 16120.57 | 0.64 |
+| won   |   kda |   xpat10 |   firstdragon |   goldat10 |   firstherald |   firstmidtower |
+|:------|------:|---------:|--------------:|-----------:|--------------:|----------------:|
+| False |  0.82 |  17986.2 |          0.42 |    15343.1 |          0.42 |            0.27 |
+| True  |  1.58 |  18412.9 |          0.58 |    16035.2 |          0.58 |            0.73 |
  
 Winning teams consistently show higher values across every early-game metric (more gold, more experience, higher KDA, and more first-objective control). The gap in `goldat10` is particularly interesting given that gold is the primary provider for getting items and powerups in the game.
  
