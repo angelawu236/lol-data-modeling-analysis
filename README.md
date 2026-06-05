@@ -58,7 +58,7 @@ Here is the head:
 ### Univariate Analysis
  
 <iframe
-  src="assets/kda_dist.html"
+  src="team_kda.html"
   width="800"
   height="450"
   frameborder="0"
@@ -68,7 +68,7 @@ The distribution of team KDA at 10 minutes is strongly right-skewed. The vast ma
 ### Bivariate Analysis
  
 <iframe
-  src="assets/gold_kda_scatter.html"
+  src="gold_vs_kda.html"
   width="800"
   height="450"
   frameborder="0"
@@ -110,7 +110,7 @@ Next, I analyze whether the missingness of `goldat10` depends on:
 **Test statistic:** Total Variation Distance (TVD) between the distribution of the column when `goldat10` is missing vs. present.
  
 <iframe
-  src="assets/missingness_league.html"
+  src="missingness.html"
   width="800"
   height="450"
   frameborder="0"
